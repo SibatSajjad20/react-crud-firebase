@@ -1,12 +1,21 @@
-# React + Vite
+# React CRUD App with Firebase Authentication
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A complete CRUD (Create, Read, Update, Delete) application built with React, featuring Firebase authentication and a clean, user-friendly interface.
 
-Currently, two official plugins are available:
+## Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- 🔐 **Firebase Authentication** - Email/password login and signup
+- 👥 **User Management** - Add, edit, delete, and view users
+- 🔍 **Search Functionality** - Search users by name, email, or phone
+- 📄 **Pagination** - Navigate through users with pagination controls
+- 🛡️ **Protected Routes** - Authentication required for CRUD operations
+- 🎨 **Clean UI** - Modern, responsive design with intuitive navigation
 
-## Expanding the ESLint configuration
+## Technologies Used
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- React 19
+- Firebase Authentication
+- React Router DOM
+- Context API for state management
+- JSONPlaceholder API for demo data
+- Vite for build tooling
